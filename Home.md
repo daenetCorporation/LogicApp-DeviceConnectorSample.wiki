@@ -9,3 +9,9 @@ Logic App consumes telemetry data and posts every message to the HTTP endpoint b
 
 **ConsoleApplication**
 ConsoleApplication is the desktop app which demonstrates how to consume API App (connector)
+
+WebDevice
+Web application which posts telemetry data to the queue. This application uses Service Bus Java Script SDK: http://developers.de/blogs/damir_dobric/archive/2014/08/12/jumpstart-azure-service-bus-javascript-sdk.aspx
+
+**Pi2 Device**
+This project contains also the Raspberry Pi2 code running on WIndows10, which sends telemetry data to the same queue. This project is not a part of solution.

@@ -1,4 +1,5 @@
 Welcome to the LogicApp-DeviceConnectorSample wiki!
+
 This is a Sample Project which demonstrates how to implement Azure ApiApp with the PollTrigger, which is consumed by the LogicApp.
 
 **ApiApp**
